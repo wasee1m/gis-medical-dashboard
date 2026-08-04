@@ -198,7 +198,7 @@ export const INITIAL_FACILITIES: Facility[] = [
   },
   {
     id: 'fac-latakia-2',
-    name: 'مشفى الأسد الوطني',
+    name: 'مشفى اللاذقية الوطني',
     type: 'hospital',
     governorate: 'اللاذقية',
     coordinates: [35.5180, 35.7800],
@@ -258,7 +258,7 @@ export const INITIAL_FACILITIES: Facility[] = [
   },
   {
     id: 'fac-deir-1',
-    name: 'مشفى الأسد بدير الزور',
+    name: 'مشفى دير الزور المركزي',
     type: 'hospital',
     governorate: 'دير الزور',
     coordinates: [35.3350, 40.1410],
