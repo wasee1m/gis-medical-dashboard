@@ -1,5 +1,6 @@
 {
-  "name": "react-example",
+  "name": "syria-gis-medical-dashboard",
+  "author": "Waseem Al-Sees <waseemalsees@gmail.com>",
   "private": true,
   "version": "0.0.0",
   "type": "module",

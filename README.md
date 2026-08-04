@@ -1,6 +1,7 @@
 # نظام المراقبة والاستجابة الطبية (GIS Medical Dashboard)
 ### لوحة مراقبة وإدارة الموارد الطبية بالوقت الفعلي للجمهورية العربية السورية
 
+**إعداد وتطوير:** المهندس وسيم (Waseem Al-Sees - waseemalsees@gmail.com)  
 **رقم الإصدار:** Rev 1.0.2  
 **تقنيات النظام:** React.js / TypeScript + Leaflet GIS + PostGIS ST_Distance + custom Streamer hook (`geo-med-react-streamer` v2.1) + Tailwind CSS
 
@@ -64,3 +65,7 @@ npm run dev
 ```
 
 التطبيق سيعمل مباشرة على المنفذ 3000: `http://localhost:3000`
+
+---
+**تطوير وبناء:** المهندس وسيم (Waseem Al-Sees)  
+**البريد الإلكتروني:** waseemalsees@gmail.com
