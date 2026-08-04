@@ -1,0 +1,6 @@
+{
+  "name": "لوحة المراقبة الطبية - GIS Medical Dashboard",
+  "description": "نظام المراقبة والاستجابة الطبية المتقدم للجمهورية العربية السورية مع تتبع بالوقت الفعلي وخوارزمية توجيه الإسعاف والسجل التاريخي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
